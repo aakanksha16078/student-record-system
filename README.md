@@ -1,2 +1,15 @@
-# student-record-system
-Student Record Management System built using Python for storing and managing student information.
+# Student Record System
+
+This is a beginner Python mini project created using dictionaries and loops.
+
+## Features
+- Stores student names and marks
+- Displays all student records
+- Finds the topper using max()
+- Calculates average marks
+
+## Technologies Used
+- Python
+
+## Author
+Aakanksha Tiwari
